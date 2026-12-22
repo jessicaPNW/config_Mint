@@ -368,21 +368,20 @@ sudo dpkg-reconfigure fontconfig
 
 logger -t config_Mint_ttf_fonts "ttf-mscorefonts-installer done."
 
-function Sidebar_Bookmarks {
-# Define the path to the bookmarks file
-BOOKMARKS_FILE="$HOME/.config/gtk-3.0/bookmarks"
-
-# Create a backup of the original bookmarks file
-cp "$BOOKMARKS_FILE" "$BOOKMARKS_FILE.bak"
-
-# Delete lines containing Music, Videos, and Pictures
-sed -i '/Music/d; /Videos/d; /Pictures/d' "$BOOKMARKS_FILE"
-
-echo "Sidebar Bookmarks for Music, Videos, and Pictures have been deleted."
-}
-logger -t config_Mint_Sidebar_Bookmarks "Sidebar Bookmarks done."
-
 # Disable auto-arrange desktop icons. Requires restart.
 # TODO: Figure out how to handle restart; may need to move to end of script. 
 sed -i 's/nemo-icon-view-auto-layout=true/nemo-icon-view-auto-layout=false/g' /$HOME/.config/nemo/desktop-metadata
 logger -t config_Mint_disabled_auto-arrange "Auto-arrange disabled. Restart to apply."
+
+Sidebar_Bookmarks remove Music, Videos, Pictures
+# Define the path to the bookmarks file
+cd $HOME/.config/gtk-3.0/bookmarks
+
+# Create a backup of the original bookmarks file
+cp bookmarks bookmarks_backup
+
+# Delete lines containing Music, Videos, and Pictures
+sed -i '/Music/d; /Videos/d; /Pictures/d' bookmarks
+
+echo "Sidebar Bookmarks for Music, Videos, and Pictures have been deleted."
+logger -t config_Mint_Sidebar_Bookmarks "Sidebar Bookmarks done."
