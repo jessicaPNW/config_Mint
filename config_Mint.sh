@@ -384,5 +384,5 @@ logger -t config_Mint_Sidebar_Bookmarks "Sidebar Bookmarks done."
 
 # Disable auto-arrange desktop icons. Requires restart.
 # TODO: Figure out how to handle restart; may need to move to end of script. 
-sed -i 's/nemo-icon-view-auto-layout=true/nemo-icon-view-auto-layout=false/g' ./.config/nemo/desktop-metadata
-logger -t config_Mint_disabled_auto-arrange "Auto-arrange disabled."
+sed -i 's/nemo-icon-view-auto-layout=true/nemo-icon-view-auto-layout=false/g' /$HOME/.config/nemo/desktop-metadata
+logger -t config_Mint_disabled_auto-arrange "Auto-arrange disabled. Restart to apply."
