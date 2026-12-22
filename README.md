@@ -2,18 +2,21 @@
 This script will configure a donated computer after it has a fresh Mint Cinnamon install. Common applications are installed, desktop shortcuts are created. Hardware is tested and documented.
 
 Update Mint
-* Update Linux Mint Cinnamon OS and applications.
+* Update Linux Mint Cinnamon OS and default applications.
 
 General Usage
 * Install Chrome web browser, Zoom, and Microsoft fonts.
-* Create desktop shortcuts and add Chrome to panel.
+* Create desktop shortcuts to Firefox, Chrome, LibreOffice, and Zoom.
 * Change clock from 24-hour to 12-hour.
-* Increase default font size in text editor and terminal.
 
 Test and document Hardware
-* Microphone, webcam, wifi 2.4 GHz, and wifi 5 GHz.
+* Microphone, speakers, and webcam. 
 * Share hardware with https://linux-hardware.org
 
+Future:
+* Test and document wifi 2.4 GHz, and wifi 5 GHz.
+* Increase default font size in Xed text editor and Terminal.
+* Add Chrome to panel.
 Ad-Blocking
 * Install ad-blocking and anti-tracking extensions to web browsers.
 * Add local news websites to Allow list.
