@@ -10,8 +10,8 @@
 # For user ease: desktop shortcuts to Firefox, Chrome, LibreOffice, and Zoom.
 # Test and document hardware: camera, microphone, wifi 2.4 GHz and 5 GHz, battery health, etc. For example, if someone is going to use Zoom, they will need a computer with working microphone and webcam.
 
-# Change from 24-hour clock to 12-hour. True/False, just double quotes.
-dconf write /org/cinnamon/desktop/interface/clock-use-24h "false"
+# Change from 24-hour clock to 12-hour.
+gsettings set org.cinnamon.desktop.interface clock-use-24h false
 
 # Change Start of Week to Monday 1. (Sunday 0, locale 7)
 gsettings set org.cinnamon.desktop.interface first-day-of-week 1
