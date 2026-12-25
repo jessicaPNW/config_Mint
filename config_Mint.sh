@@ -373,9 +373,9 @@ logger -t config_Mint_ttf_fonts "ttf-mscorefonts-installer done."
 sed -i 's/nemo-icon-view-auto-layout=true/nemo-icon-view-auto-layout=false/g' /$HOME/.config/nemo/desktop-metadata
 logger -t config_Mint_disabled_auto-arrange "Auto-arrange disabled. Restart to apply."
 
-Sidebar_Bookmarks remove Music, Videos, Pictures
+# Sidebar_Bookmarks remove Music, Videos, Pictures
 # Define the path to the bookmarks file
-cd $HOME/.config/gtk-3.0/bookmarks
+cd $HOME/.config/gtk-3.0/
 
 # Create a backup of the original bookmarks file
 cp bookmarks bookmarks_backup
